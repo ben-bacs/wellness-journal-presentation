@@ -23,7 +23,7 @@ async function toDataUrl(url: string): Promise<string> {
 
 /**
  * Generates a perfectly proportioned 16:9 widescreen PowerPoint presentation for Benedict Neil D. Bacud (BSIT 4B)
- * with exact layout bounds (13.333 x 7.5 in) preventing any clipping or overflow.
+ * with explicit aspect-ratio preserving image sizing (type: 'cover' / 'contain') preventing any distortion or stretching.
  */
 export async function generateWellnessPresentation(data: WellnessContent): Promise<void> {
   const pptx = new pptxgen();
@@ -68,7 +68,7 @@ export async function generateWellnessPresentation(data: WellnessContent): Promi
     toDataUrl(data.musicMindfulness.imagePaths[1]),
   ]);
 
-  // Helper to add standard slide footer (strictly within bounds)
+  // Helper to add standard slide footer
   const addSlideFooter = (slide: pptxgen.Slide, slideNum: number, totalSlides = 7) => {
     slide.addShape(pptx.ShapeType.line, {
       x: 0.8,
@@ -206,7 +206,7 @@ export async function generateWellnessPresentation(data: WellnessContent): Promi
       );
     });
 
-    // Right Column: Embedded Cover Photo Frame
+    // Right Column: Embedded Cover Photo (aspect ratio preserved)
     slide.addShape(pptx.ShapeType.roundRect, {
       x: 8.4,
       y: 0.6,
@@ -224,6 +224,7 @@ export async function generateWellnessPresentation(data: WellnessContent): Promi
         y: 0.8,
         w: 3.7,
         h: 4.9,
+        sizing: { type: 'cover', w: 3.7, h: 4.9 },
         rounding: true,
       });
     }
@@ -333,7 +334,7 @@ export async function generateWellnessPresentation(data: WellnessContent): Promi
   }
 
   // ==========================================================================
-  // SLIDE 3: SLEEP — SYSTEM RESTART (WITH REAL SLEEP TRACKER EVIDENCE)
+  // SLIDE 3: SLEEP — SYSTEM RESTART (UNSTRETCHED PHONE TELEMETRY)
   // ==========================================================================
   {
     const slide = pptx.addSlide();
@@ -362,7 +363,7 @@ export async function generateWellnessPresentation(data: WellnessContent): Promi
       bold: true,
     });
 
-    // Left: Embedded Real Sleep Tracker Photo Evidence
+    // Left: Embedded Sleep Tracker (contain mode prevents squishing)
     slide.addShape(pptx.ShapeType.roundRect, {
       x: 0.8,
       y: 1.35,
@@ -380,6 +381,7 @@ export async function generateWellnessPresentation(data: WellnessContent): Promi
         y: 1.5,
         w: 4.2,
         h: 4.5,
+        sizing: { type: 'contain', w: 4.2, h: 4.5 },
         rounding: true,
       });
     }
@@ -482,7 +484,7 @@ export async function generateWellnessPresentation(data: WellnessContent): Promi
   }
 
   // ==========================================================================
-  // SLIDE 4: HEALTHY EATING — PROPER FUEL (WITH REAL 3 MEAL PHOTOS)
+  // SLIDE 4: HEALTHY EATING — PROPER FUEL (UNSTRETCHED MEAL CARDS)
   // ==========================================================================
   {
     const slide = pptx.addSlide();
@@ -526,7 +528,7 @@ export async function generateWellnessPresentation(data: WellnessContent): Promi
         line: { color: COLOR_BORDER, width: 1.5 },
       });
 
-      // Meal Photo
+      // Meal Photo with type: 'cover' (natural crop, no distortion)
       if (mealImgs[idx]) {
         slide.addImage({
           data: mealImgs[idx],
@@ -534,6 +536,7 @@ export async function generateWellnessPresentation(data: WellnessContent): Promi
           y: 1.5,
           w: 3.45,
           h: 2.15,
+          sizing: { type: 'cover', w: 3.45, h: 2.15 },
           rounding: true,
         });
       }
@@ -607,7 +610,7 @@ export async function generateWellnessPresentation(data: WellnessContent): Promi
   }
 
   // ==========================================================================
-  // SLIDE 5: PHYSICAL EXERCISE — JOGGING (WITH SELFIE & STRAVA ROUTE)
+  // SLIDE 5: PHYSICAL EXERCISE (UNSTRETCHED SELFIE & STRAVA ROUTE)
   // ==========================================================================
   {
     const slide = pptx.addSlide();
@@ -636,7 +639,7 @@ export async function generateWellnessPresentation(data: WellnessContent): Promi
       bold: true,
     });
 
-    // Left Column: 2 Embedded Photos (Selfie & Strava Route)
+    // Left Column: 2 Embedded Photos with type: 'cover'
     slide.addShape(pptx.ShapeType.roundRect, {
       x: 0.8,
       y: 1.35,
@@ -654,6 +657,7 @@ export async function generateWellnessPresentation(data: WellnessContent): Promi
         y: 1.5,
         w: 2.5,
         h: 4.5,
+        sizing: { type: 'cover', w: 2.5, h: 4.5 },
         rounding: true,
       });
     }
@@ -665,6 +669,7 @@ export async function generateWellnessPresentation(data: WellnessContent): Promi
         y: 1.5,
         w: 2.5,
         h: 4.5,
+        sizing: { type: 'cover', w: 2.5, h: 4.5 },
         rounding: true,
       });
     }
@@ -771,7 +776,7 @@ export async function generateWellnessPresentation(data: WellnessContent): Promi
   }
 
   // ==========================================================================
-  // SLIDE 6: MUSIC AND MINDFULNESS (WITH MEDITATION PHOTO & SPOTIFY ART)
+  // SLIDE 6: MUSIC AND MINDFULNESS (LANDSCAPE 16:9 IMAGES, ZERO DISTORTION)
   // ==========================================================================
   {
     const slide = pptx.addSlide();
@@ -800,7 +805,7 @@ export async function generateWellnessPresentation(data: WellnessContent): Promi
       bold: true,
     });
 
-    // Left Column: 2 Embedded Photos (Meditation & Album Art)
+    // Left Column: 2 Stacked 16:9 Landscape Photos
     slide.addShape(pptx.ShapeType.roundRect, {
       x: 0.8,
       y: 1.35,
@@ -816,8 +821,9 @@ export async function generateWellnessPresentation(data: WellnessContent): Promi
         data: meditationImg,
         x: 1.0,
         y: 1.5,
-        w: 2.5,
-        h: 4.5,
+        w: 5.2,
+        h: 2.2,
+        sizing: { type: 'cover', w: 5.2, h: 2.2 },
         rounding: true,
       });
     }
@@ -825,10 +831,11 @@ export async function generateWellnessPresentation(data: WellnessContent): Promi
     if (albumImg) {
       slide.addImage({
         data: albumImg,
-        x: 3.7,
-        y: 1.5,
-        w: 2.5,
-        h: 4.5,
+        x: 1.0,
+        y: 3.85,
+        w: 5.2,
+        h: 2.2,
+        sizing: { type: 'cover', w: 5.2, h: 2.2 },
         rounding: true,
       });
     }
