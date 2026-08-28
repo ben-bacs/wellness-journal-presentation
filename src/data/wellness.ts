@@ -96,8 +96,8 @@ export const wellnessData: WellnessContent = {
     duration: "8.5 Hours",    // [Replace with total hours of sleep]
     qualityRating: "92% Sleep Quality Score",
     reflection: "Waking up after an uninterrupted 8.5-hour sleep cycle felt like a complete hardware reboot. Mental fog was absent, morning alertness was immediate, and my physical energy felt thoroughly replenished for the day's cognitive load.",
-    trackerUrl: "https://example.com/sleep-tracker", // [Replace with your Sleep Tracker URL or App Screenshot Link]
-    imagePath: "./images/sleep/sleep-tracker.svg",     // [Replace with your sleep tracker / morning photo: e.g. "./images/sleep/sleep-photo.jpg"]
+    trackerUrl: "https://ben-bacs.github.io/Sleep-Tracker/",
+    imagePath: "./images/sleep/sleep-tracker.png",
     metrics: [
       { label: "BEDTIME", value: "11:00 PM", description: "Circadian consistency" },
       { label: "WAKE-UP TIME", value: "07:30 AM", description: "Natural awakening" },
