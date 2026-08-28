@@ -176,7 +176,7 @@ export const wellnessData: WellnessContent = {
     avgPace: "6'26\" / km",
     routeLocation: "Mandurriao • Megaworld Boulevard & Iloilo City Bike Lane",
     reflection: "Running the 3.60 km Mandurriao & Megaworld Boulevard loop at a steady 6:26 /km pace with my jogging partner cleared away mental fatigue. Pushing through the evening route elevated my heart rate, boosted my stamina, and revitalized my mood.",
-    stravaUrl: "https://www.strava.com/athletes/125211904",
+    stravaUrl: "https://strava.app.link/TiQ27CvxY5b",
     imagePaths: [
       "./images/exercise/jog-selfie.jpg",
       "./images/exercise/jog-stats-1.jpg",
