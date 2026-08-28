@@ -6,14 +6,6 @@ import { WellnessContent } from '../types';
  * ============================================================================
  * Student: Benedict Neil D. Bacud (BSIT 4B)
  * Project: A Day of Reset - Four Habits for Better System Performance
- * 
- * INSTRUCTIONS FOR BENEDICT:
- * - You can replace any text, metrics, reflection notes, and URLs in this file.
- * - To use your own photos, put them into the `public/images/...` subfolders
- *   and update the corresponding `imagePath` or `imagePaths` below.
- * - All changes in this file will automatically update both the Website,
- *   the Presentation Mode, and the Downloadable PowerPoint (.pptx)!
- * ============================================================================
  */
 
 export const wellnessData: WellnessContent = {
@@ -34,8 +26,8 @@ export const wellnessData: WellnessContent = {
   // --------------------------------------------------------------------------
   hero: {
     badge: "BSIT 4B • WELLNESS PORTFOLIO",
-    intro: "A dedicated 24-hour protocol documenting four interconnected lifestyle interventions: restorative sleep, precision nutrition, cardiovascular jogging, and auditory mindfulness. Engineered to restore cognitive clarity and peak biological system performance.",
-    coverImagePath: "./images/cover/hero-cover.svg", // Replace with your cover photo: e.g. "./images/cover/my-cover.jpg"
+    intro: "A dedicated 24-hour reset protocol documenting four interconnected lifestyle interventions: circadian sleep recovery, precision nutrition in Iloilo City, sunset jogging along Mandurriao, and a Chase Atlantic mindfulness meditation session. Engineered to restore cognitive clarity and peak biological system performance.",
+    coverImagePath: "./images/cover/cover-photo.jpg",
     quickStats: [
       { label: "HABITS TRACKED", value: "4 Core Pillars" },
       { label: "SYSTEM REBOOT", value: "24-Hour Cycle" },
@@ -61,7 +53,7 @@ export const wellnessData: WellnessContent = {
       number: "02",
       title: "Healthy Eating",
       tagline: "Proper Fuel",
-      description: "Fueling metabolic performance and sustained energy with wholesome, nutrient-dense breakfast, lunch, and dinner.",
+      description: "Fueling metabolic performance and sustained energy with wholesome, nutrient-dense breakfast, lunch, and dinner across Iloilo City.",
       iconName: "Utensils",
       targetSection: "nutrition-section",
     },
@@ -70,7 +62,7 @@ export const wellnessData: WellnessContent = {
       number: "03",
       title: "Physical Exercise",
       tagline: "Performance Maintenance",
-      description: "Cardiovascular jogging to enhance oxygen uptake, elevate stamina, and stimulate endorphin synthesis.",
+      description: "Cardiovascular jogging along Megaworld Blvd & Mandurriao to elevate stamina, oxygen uptake, and endorphins.",
       iconName: "Activity",
       targetSection: "exercise-section",
     },
@@ -79,7 +71,7 @@ export const wellnessData: WellnessContent = {
       number: "04",
       title: "Music & Mindfulness",
       tagline: "Mental Reset",
-      description: "Auditory immersion and contemplative quiet to downregulate autonomic stress and sharpen attention.",
+      description: "Auditory immersion with Chase Atlantic and contemplative meditation to downregulate stress and sharpen attention.",
       iconName: "Headphones",
       targetSection: "mindfulness-section",
     },
@@ -91,18 +83,18 @@ export const wellnessData: WellnessContent = {
   sleep: {
     title: "Sleep",
     subtitle: "System Restart",
-    bedtime: "11:00 PM",      // [Replace with your exact bedtime]
-    wakeupTime: "07:30 AM",   // [Replace with your exact wake-up time]
-    duration: "8.5 Hours",    // [Replace with total hours of sleep]
-    qualityRating: "92% Sleep Quality Score",
-    reflection: "Waking up after an uninterrupted 8.5-hour sleep cycle felt like a complete hardware reboot. Mental fog was absent, morning alertness was immediate, and my physical energy felt thoroughly replenished for the day's cognitive load.",
+    bedtime: "11:28 PM",
+    wakeupTime: "06:51 AM",
+    duration: "6h 09m (7h 23m in bed)",
+    qualityRating: "92 / 100 Sleep Rating",
+    reflection: "Tracking my sleep session showed a 92 rating with solid deep and still cycles throughout the night (resting heart rate averaging 64 bpm). Waking up at 6:51 AM allowed my mind to reset cleanly without morning grogginess.",
     trackerUrl: "https://ben-bacs.github.io/Sleep-Tracker/",
     imagePath: "./images/sleep/sleep-tracker.png",
     metrics: [
-      { label: "BEDTIME", value: "11:00 PM", description: "Circadian consistency" },
-      { label: "WAKE-UP TIME", value: "07:30 AM", description: "Natural awakening" },
-      { label: "TOTAL DURATION", value: "8.5 Hours", description: "Sufficient deep & REM cycles" },
-      { label: "REST FACTOR", value: "High Recovery", description: "Decreased morning cortisol" },
+      { label: "BEDTIME", value: "11:28 PM", description: "Consistent sleep onset" },
+      { label: "WAKE-UP TIME", value: "06:51 AM", description: "Natural morning rising" },
+      { label: "TIME ASLEEP", value: "6h 09m", description: "Deep & Still sleep logged" },
+      { label: "SLEEP RATING", value: "92 / 100", description: "Resting HR avg 64 bpm" },
     ],
   },
 
@@ -112,61 +104,61 @@ export const wellnessData: WellnessContent = {
   nutrition: {
     title: "Healthy Eating",
     subtitle: "Proper Fuel",
-    intro: "Structured nutrition is the core biochemical fuel source of high cognitive output. Three balanced meals provided sustained glycemic balance without energy crashes.",
+    intro: "Structured nutrition is the biochemical fuel source for cognitive output. Three balanced meals provided sustained metabolic energy without afternoon crashes.",
     meals: [
       {
         id: "breakfast",
         mealType: "Breakfast",
         number: "01",
-        name: "Rolled Oats Bowl with Berries, Banana & Honey", // [Replace with your breakfast meal name]
-        time: "08:15 AM",
+        name: "Steamed White Rice, Savory Chicken Afritada & Fresh Laswa Soup",
+        time: "08:30 AM",
         ingredients: [
-          "Whole Grain Rolled Oats",
-          "Fresh Blueberries & Sliced Bananas",
-          "Chia Seeds & Crushed Almonds",
-          "Low-Fat Milk & Wild Honey",
+          "Steamed White Rice",
+          "Tender Chicken in Tomato Afritada Stew",
+          "Fresh Squash & Okra Vegetable Soup (Laswa)",
+          "Pure Mineral Water",
         ],
-        nutritionNote: "Complex low-glycemic carbohydrates provide steady glucose delivery to the brain, while antioxidants combat oxidative stress.",
-        locationName: "Home Kitchen, Quezon City", // [Replace with your location or restaurant name]
-        mapUrl: "https://maps.google.com/?q=14.6760,121.0437", // [Replace with your Google Maps URL]
-        imagePath: "./images/meals/breakfast.svg", // [Replace with your breakfast meal photo]
-        tags: ["Low Glycemic", "High Fiber", "Brain Fuel"],
+        nutritionNote: "Wholesome combination of complex carbohydrates from rice, lean poultry protein, and fiber-rich local vegetables (squash, okra, greens) delivering essential vitamins and minerals for morning energy.",
+        locationName: "Our Lady of Fatima, Jaro, Iloilo City",
+        mapUrl: "https://www.google.com/maps/place/PH96%2BPP9,+Our+Lady+of+Fatima,+Jaro,+Iloilo+City,+Iloilo/@10.7191948,122.5615778,20.5z/data=!4m15!1m8!3m7!1s0x33aee56fe538d781:0xe8250cd6bc30a488!2sIloilo+City,+Iloilo!3b1!8m2!3d10.7301854!4d122.5591148!16zL20vMDR3ZGIx!3m5!1s0x33aee518588e8987:0x1df9b117fb7cc856!8m2!3d10.7192722!4d122.5618104!16s%2Fg%2F11v0__gf6g?entry=ttu&g_ep=EgoyMDI2MDgyNS4wIKXMDSoASAFQAw%3D%3D",
+        imagePath: "./images/meals/meal-1.jpg",
+        tags: ["High Protein", "Vitamins & Fiber", "Home Cooked"],
       },
       {
         id: "lunch",
         mealType: "Lunch",
         number: "02",
-        name: "Grilled Chicken Breast, Brown Rice & Steamed Greens", // [Replace with your lunch meal name]
-        time: "12:30 PM",
+        name: "Hearty Chicken Menudo Stew with Squash & Mung Bean Sprouts (Togue) Soup",
+        time: "12:45 PM",
         ingredients: [
-          "Herb-Marinated Chicken Breast",
-          "Steamed Brown Rice",
-          "Broccoli, Carrots & Snap Peas",
-          "Cold-Pressed Extra Virgin Olive Oil",
+          "Steamed White Rice",
+          "Chicken & Sliced Sausage Menudo Stew",
+          "Nutrient-Dense Squash & Bean Sprouts (Togue) Broth",
+          "Diced Bell Peppers & Carrots",
         ],
-        nutritionNote: "High lean protein promotes muscle protein synthesis, while dietary fiber and micronutrients ensure smooth metabolic processing.",
-        locationName: "Healthy Fuel Hub, Diliman", // [Replace with your location or restaurant name]
-        mapUrl: "https://maps.google.com/?q=14.6537,121.0685", // [Replace with your Google Maps URL]
-        imagePath: "./images/meals/lunch.svg", // [Replace with your lunch meal photo]
-        tags: ["Lean Protein", "Micronutrients", "Sustained Energy"],
+        nutritionNote: "Savory high-protein lunch paired with bean sprouts and squash soup providing micronutrients, potassium, and sustained satiety through afternoon study sessions.",
+        locationName: "Our Lady of Fatima, Jaro, Iloilo City",
+        mapUrl: "https://www.google.com/maps/place/PH96%2BPP9,+Our+Lady+of+Fatima,+Jaro,+Iloilo+City,+Iloilo/@10.7191948,122.5615778,20.5z/data=!4m15!1m8!3m7!1s0x33aee56fe538d781:0xe8250cd6bc30a488!2sIloilo+City,+Iloilo!3b1!8m2!3d10.7301854!4d122.5591148!16zL20vMDR3ZGIx!3m5!1s0x33aee518588e8987:0x1df9b117fb7cc856!8m2!3d10.7192722!4d122.5618104!16s%2Fg%2F11v0__gf6g?entry=ttu&g_ep=EgoyMDI2MDgyNS4wIKXMDSoASAFQAw%3D%3D",
+        imagePath: "./images/meals/meal-2.jpg",
+        tags: ["Lean Protein", "Mineral Rich", "Sustained Energy"],
       },
       {
         id: "dinner",
         mealType: "Dinner",
         number: "03",
-        name: "Pan-Seared Salmon Fillet with Sweet Potato & Asparagus", // [Replace with your dinner meal name]
-        time: "07:00 PM",
+        name: "Artisanal Cheeseburger with Crispy Chicken Sandwich & Iced Ube Shake",
+        time: "07:30 PM",
         ingredients: [
-          "Fresh Atlantic Salmon Fillet",
-          "Baked Japanese Sweet Potato",
-          "Tender Grilled Asparagus",
-          "Lemon-Dill Herb Glaze",
+          "Toasted Sesame Brioche Bun",
+          "Seasoned Beef Patty with Melted Cheese",
+          "Crispy Fried Chicken Patty with Pickles & Sauce",
+          "Signature Iced Ube Beverage",
         ],
-        nutritionNote: "Essential Omega-3 fatty acids (EPA/DHA) support cellular recovery and neurotransmitter membrane fluidity prior to sleep.",
-        locationName: "Green Table Bistro, Katipunan", // [Replace with your location or restaurant name]
-        mapUrl: "https://maps.google.com/?q=14.6392,121.0776", // [Replace with your Google Maps URL]
-        imagePath: "./images/meals/dinner.svg", // [Replace with your dinner meal photo]
-        tags: ["Omega-3 Rich", "Easy Digestion", "Cellular Repair"],
+        nutritionNote: "Post-exercise recovery dinner at KALANPH providing calorie replenishment, dietary fats, and protein restoration following an evening cardiovascular run.",
+        locationName: "KALANPH, Jaro / Mandurriao, Iloilo City",
+        mapUrl: "https://www.google.com/maps/place/KALANPH/@10.7188482,122.5635917,18.25z/data=!4m15!1m8!3m7!1s0x33aee56fe538d781:0xe8250cd6bc30a488!2sIloilo+City,+Iloilo!3b1!8m2!3d10.7301854!4d122.5591148!16zL20vMDR3ZGIx!3m5!1s0x33aee51daac6b825:0x63b7aa094106e486!8m2!3d10.7196828!4d122.5650322!16s%2Fg%2F11rc48myvg?entry=ttu&g_ep=EgoyMDI2MDgyNS4wIKXMDSoASAFQAw%3D%3D",
+        imagePath: "./images/meals/meal-3.jpg",
+        tags: ["Post-Workout Refuel", "KALANPH", "Hearty Dinner"],
       },
     ],
   },
@@ -177,25 +169,25 @@ export const wellnessData: WellnessContent = {
   exercise: {
     title: "Physical Exercise",
     subtitle: "Performance Maintenance",
-    activityType: "Morning Outdoor Jogging",
-    date: "October 24, 2025 • 06:15 AM", // [Replace with your exercise date & time]
-    distance: "5.24 km",                   // [Replace with your jogging distance]
-    duration: "29 mins 45 secs",          // [Replace with your duration]
-    avgPace: "5'41\" / km",               // [Replace with your average pace]
-    routeLocation: "University Academic Oval & Community Loop", // [Replace with your route]
-    reflection: "Pushing through an early morning 5K jog flushed out lingering physical lethargy. The rhythmic cardiovascular exertion elevated heart rate into an optimal aerobic zone, boosting endorphin levels and establishing sharp cognitive momentum for the day.",
-    stravaUrl: "https://www.strava.com/athletes/REPLACE_ME", // [Replace with your Strava Athlete profile or activity URL]
+    activityType: "Evening Sunset Jogging Session",
+    date: "Today at 5:50 PM • Strava App",
+    distance: "3.60 km",
+    duration: "23 mins 12 secs",
+    avgPace: "6'26\" / km",
+    routeLocation: "Mandurriao • Megaworld Boulevard & Iloilo City Bike Lane",
+    reflection: "Running the 3.60 km Mandurriao & Megaworld Boulevard loop at a steady 6:26 /km pace with my jogging partner cleared away mental fatigue. Pushing through the evening route elevated my heart rate, boosted my stamina, and revitalized my mood.",
+    stravaUrl: "https://www.strava.com/athletes/125211904",
     imagePaths: [
-      "./images/exercise/jogging-1.svg", // [Replace with photo 1: Route / Start]
-      "./images/exercise/jogging-2.svg", // [Replace with photo 2: Pace / Splits]
-      "./images/exercise/jogging-3.svg", // [Replace with photo 3: Post-run recovery]
+      "./images/exercise/jog-selfie.jpg",
+      "./images/exercise/jog-stats-1.jpg",
+      "./images/exercise/jog-stats-2.jpg",
     ],
     metrics: [
-      { label: "DISTANCE", value: "5.24", unit: "KM" },
-      { label: "TOTAL TIME", value: "29:45", unit: "MINS" },
-      { label: "AVERAGE PACE", value: "5:41", unit: "/KM" },
-      { label: "AVG HEART RATE", value: "148", unit: "BPM" },
-      { label: "EST. CALORIES", value: "385", unit: "KCAL" },
+      { label: "DISTANCE", value: "3.60", unit: "KM" },
+      { label: "TOTAL TIME", value: "23:12", unit: "MINS" },
+      { label: "AVERAGE PACE", value: "6:26", unit: "/KM" },
+      { label: "ROUTE", value: "Megaworld Blvd", unit: "ILOILO" },
+      { label: "STRAVA LOG", value: "Ang Isang Utos", unit: "VERIFIED" },
     ],
   },
 
@@ -205,22 +197,22 @@ export const wellnessData: WellnessContent = {
   musicMindfulness: {
     title: "Music and Mindfulness",
     subtitle: "Mental Reset",
-    playlistOrAlbum: "Ambient Focus & Binaural Alpha Waves", // [Replace with your album/track/playlist]
-    artistOrGenre: "Max Richter, Brian Eno & Lo-Fi Acoustic", // [Replace with artist/genre]
-    duration: "35 Minutes",                                   // [Replace with listening duration]
-    moodBefore: "Fatigued, overstimulated by screens, and mentally fragmented.", // [Replace with mood before]
-    moodAfter: "Calm, grounded, laser-focused, and mentally clear.",            // [Replace with mood after]
-    reflection: "Taking an intentional 35-minute sensory break with noise-canceling audio helped decelerate rapid thought cycles. Shifting attention away from monitors to acoustic ambient frequencies provided an instant autonomic nervous system decompression.",
-    spotifyUrl: "https://open.spotify.com/user/REPLACE_ME", // [Replace with your Spotify Profile or Playlist URL]
+    playlistOrAlbum: "Chase Atlantic Discography & Melodic Tracks",
+    artistOrGenre: "Chase Atlantic • Alt R&B / Dream Pop / Atmospheric",
+    duration: "45 Minutes",
+    moodBefore: "Mentally exhausted, overstimulated by screen time and daily tasks.",
+    moodAfter: "Refreshed, centered, calm, and mentally clear.",
+    reflection: "Putting on my headphones and tuning into Chase Atlantic during a 45-minute meditation and auditory reset session allowed my breathing to slow and my thoughts to settle. Stepping away from digital screens and resting in quiet contemplation brought deep mental clarity and renewed focus.",
+    spotifyUrl: "https://open.spotify.com/album/6rcnUgf07ihw83jjuaCXfR?si=_UNXfs_gR1ebqHv15rz0Zw",
     imagePaths: [
-      "./images/music/music-session-1.svg", // [Replace with Music / Headphones / Setup photo]
-      "./images/music/music-session-2.svg", // [Replace with Mindfulness space / Environment photo]
+      "./images/music/meditation-photo.jpg",
+      "./images/music/chase-atlantic-album.png",
     ],
     focusPillars: [
-      "Binaural Beat Entrainment (8-12 Hz Alpha waves)",
-      "Zero Visual Stimulation (Screen detox)",
-      "Box Breathing Protocol (4-4-4-4 seconds)",
-      "Parasympathetic Tone Activation",
+      "Auditory Immersion with Over-Ear Headphones",
+      "Screen Detox & Sensory Decompression",
+      "Calm Breathing & Heart-Rate Stabilization",
+      "Parasympathetic Tone & Mindful Reset",
     ],
   },
 
@@ -230,26 +222,25 @@ export const wellnessData: WellnessContent = {
   finalReflection: {
     title: "Final Reflection",
     subtitle: "System Synthesis & Takeaways",
-    mainReflection: "Completing these four activities showed me that recovery does not require complicated changes. Sufficient sleep, nutritious food, regular movement, and intentional listening can improve how I function physically and mentally.",
+    mainReflection: "Completing these four activities showed me that recovery does not require complicated changes. Sufficient sleep, nutritious food, regular movement along Mandurriao, and intentional listening with meditation can improve how I function physically and mentally.",
     keyTakeaways: [
       {
         habit: "Sleep (System Restart)",
-        benefit: "Establishes baseline neurochemical stability, memory consolidation, and consistent morning willpower.",
+        benefit: "Recorded a 92 rating with 6h 09m of rest (64 bpm resting HR), establishing morning mental stability.",
       },
       {
         habit: "Nutrition (Proper Fuel)",
-        benefit: "Eliminates post-meal brain fog and provides sustained physical glucose and cellular building blocks.",
+        benefit: "Balanced meals in Jaro and dinner at KALANPH sustained energy without afternoon brain fog.",
       },
       {
         habit: "Exercise (Maintenance)",
-        benefit: "Strengthens cardiovascular endurance, oxygenates neural tissues, and triggers mood-lifting endorphins.",
+        benefit: "Completed 3.60 km at Megaworld Blvd at 6:26/km pace, invigorating circulation and endorphins.",
       },
       {
         habit: "Mindfulness (Mental Reset)",
-        benefit: "Interrupts chronic sympathetic stress and restores deep focus and intentional execution.",
+        benefit: "A 45-minute Chase Atlantic meditation session calmed autonomic stress and restored laser focus.",
       },
     ],
     concludingThought: "When balanced holistically, these four habits transform daily student workflow from reactive fatigue into sustainable, high-performance well-being.",
   },
 };
-
