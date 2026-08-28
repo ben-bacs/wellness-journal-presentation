@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="sleepBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181818"/>
+      <stop offset="100%" stop-color="#0B0B0B"/>
+    </linearGradient>
+    <linearGradient id="sleepGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFD84D"/>
+      <stop offset="100%" stop-color="#FFC400"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" rx="24" fill="url(#sleepBg)"/>
+  <rect x="2" y="2" width="796" height="596" rx="22" fill="none" stroke="#2B2B2B" stroke-width="2"/>
+
+  <!-- Top Asymmetric Gold Accent -->
+  <path d="M520 0 L800 0 L800 240 L600 240 Z" fill="#FFC400" opacity="0.95"/>
+  <circle cx="680" cy="110" r="45" fill="#090909"/>
+  <!-- Moon Icon inside Gold Corner -->
+  <path d="M690 90 A 25 25 0 0 0 665 125 A 28 28 0 1 1 690 90 Z" fill="#FFC400"/>
+
+  <!-- Main Sleep Card Graphic -->
+  <rect x="60" y="70" width="460" height="460" rx="20" fill="#141414" stroke="#2A2A2A" stroke-width="1.5"/>
+  
+  <text x="100" y="130" fill="#FFC400" font-family="sans-serif" font-size="14" font-weight="800" letter-spacing="3">HABIT 01 / SLEEP RECOVERY</text>
+  <text x="100" y="175" fill="#FFFFFF" font-family="sans-serif" font-size="32" font-weight="800">System Restart</text>
+
+  <!-- Sleep Cycles Wave Chart Simulation -->
+  <rect x="100" y="210" width="380" height="150" rx="14" fill="#090909" stroke="#222222" stroke-width="1"/>
+  
+  <!-- Wave line -->
+  <path d="M110 320 Q140 240 170 300 T230 250 T290 330 T350 240 T410 310 T470 270" fill="none" stroke="#FFC400" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="170" cy="300" r="5" fill="#FFD84D"/>
+  <circle cx="230" cy="250" r="6" fill="#FFC400"/>
+  <circle cx="350" cy="240" r="6" fill="#FFC400"/>
+
+  <text x="120" y="240" fill="#A8A8A8" font-family="monospace" font-size="11">DEEP</text>
+  <text x="120" y="280" fill="#A8A8A8" font-family="monospace" font-size="11">REM</text>
+  <text x="120" y="320" fill="#A8A8A8" font-family="monospace" font-size="11">LIGHT</text>
+
+  <!-- Bottom Metric Highlights -->
+  <g transform="translate(100, 390)">
+    <rect width="180" height="100" rx="14" fill="#1E1E1E"/>
+    <text x="20" y="35" fill="#A8A8A8" font-family="sans-serif" font-size="12" font-weight="600">BEDTIME / WAKE</text>
+    <text x="20" y="70" fill="#FFC400" font-family="sans-serif" font-size="20" font-weight="800">11:00 PM → 7:30 AM</text>
+  </g>
+
+  <g transform="translate(300, 390)">
+    <rect width="180" height="100" rx="14" fill="#1E1E1E"/>
+    <text x="20" y="35" fill="#A8A8A8" font-family="sans-serif" font-size="12" font-weight="600">TOTAL SLEEP</text>
+    <text x="20" y="70" fill="#FFFFFF" font-family="sans-serif" font-size="22" font-weight="800">8.5 Hours</text>
+  </g>
+
+  <!-- Side Info -->
+  <rect x="560" y="270" width="190" height="260" rx="16" fill="#141414" stroke="#2A2A2A"/>
+  <circle cx="600" cy="310" r="16" fill="#FFC400"/>
+  <text x="600" y="315" fill="#090909" font-family="sans-serif" font-size="12" font-weight="800" text-anchor="middle">✓</text>
+  <text x="630" y="315" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="700">Restored</text>
+  <text x="580" y="360" fill="#A8A8A8" font-family="sans-serif" font-size="13" width="150">Optimal circadian alignment allows cognitive reset and physical tissue repair.</text>
+  
+  <rect x="580" y="460" width="150" height="42" rx="21" fill="#FFC400"/>
+  <text x="655" y="486" fill="#090909" font-family="sans-serif" font-size="12" font-weight="800" text-anchor="middle">PHOTO PLACEHOLDER</text>
+</svg>
+

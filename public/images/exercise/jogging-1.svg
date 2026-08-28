@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="ex1Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#242424"/>
+      <stop offset="100%" stop-color="#101010"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" rx="20" fill="url(#ex1Grad)"/>
+  <rect x="2" y="2" width="596" height="446" rx="18" fill="none" stroke="#2B2B2B" stroke-width="2"/>
+
+  <!-- Top Yellow Accent -->
+  <rect x="30" y="30" width="160" height="34" rx="17" fill="#FFC400"/>
+  <text x="110" y="52" fill="#090909" font-family="sans-serif" font-size="12" font-weight="900" text-anchor="middle" letter-spacing="1">ROUTE &amp; START</text>
+
+  <!-- Visual: Running GPS Track Path -->
+  <g transform="translate(60, 90)">
+    <rect width="480" height="230" rx="16" fill="#141414" stroke="#262626" stroke-width="1.5"/>
+    <!-- Simulated GPS route map -->
+    <path d="M 50 160 C 80 120, 120 180, 180 80 C 240 20, 300 150, 360 90 C 400 60, 420 110, 440 70" fill="none" stroke="#FFC400" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="50" cy="160" r="10" fill="#4CAF50"/>
+    <circle cx="50" cy="160" r="4" fill="#FFFFFF"/>
+    
+    <circle cx="440" cy="70" r="10" fill="#FF5252"/>
+    <circle cx="440" cy="70" r="4" fill="#FFFFFF"/>
+
+    <!-- Elevation Profile Overlay -->
+    <path d="M 50 200 L 120 185 L 200 195 L 280 170 L 360 190 L 440 180 L 440 210 L 50 210 Z" fill="#FFC400" opacity="0.15"/>
+    <path d="M 50 200 L 120 185 L 200 195 L 280 170 L 360 190 L 440 180" fill="none" stroke="#FFC400" stroke-width="2"/>
+
+    <text x="70" y="40" fill="#FFFFFF" font-family="sans-serif" font-size="16" font-weight="800">Community Park Loop</text>
+    <text x="70" y="60" fill="#A8A8A8" font-family="sans-serif" font-size="12">Warmup &amp; Steady Aerobic Cadence</text>
+  </g>
+
+  <!-- Photo placeholder indicator -->
+  <text x="40" y="375" fill="#FFFFFF" font-family="sans-serif" font-size="20" font-weight="800">Morning Trail Session</text>
+  <text x="40" y="405" fill="#A8A8A8" font-family="sans-serif" font-size="13">Cardiovascular conditioning to stimulate endorphin release and stamina.</text>
+</svg>
+

@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #090909;
+  color: #F8F8F5;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom modern scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090909;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #282828;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FFC400;
+}
+
+/* Keyframe animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Print / PDF generation styles */
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #111111 !important;
+    font-size: 11pt;
+  }
+
+  header,
+  footer,
+  #downloads,
+  button,
+  .no-print {
+    display: none !important;
+  }
+
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  section {
+    page-break-after: always;
+    break-after: page;
+    padding: 20px 0 !important;
+    border-bottom: 2px solid #ddd !important;
+    background: transparent !important;
+  }
+
+  .bg-surface,
+  .bg-charcoal,
+  .bg-surface-elevated {
+    background-color: #f7f7f7 !important;
+    border-color: #cccccc !important;
+    color: #111111 !important;
+    box-shadow: none !important;
+  }
+
+  .text-offwhite,
+  .text-muted {
+    color: #222222 !important;
+  }
+
+  .text-yellow-brand,
+  .text-yellow-warm {
+    color: #996e00 !important;
+  }
+
+  .border-border-dark {
+    border-color: #e0e0e0 !important;
+  }
+
+  img, svg {
+    max-width: 100% !important;
+    page-break-inside: avoid;
+  }
+}
+

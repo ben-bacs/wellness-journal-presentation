@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="ex3Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#242424"/>
+      <stop offset="100%" stop-color="#101010"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" rx="20" fill="url(#ex3Grad)"/>
+  <rect x="2" y="2" width="596" height="446" rx="18" fill="none" stroke="#2B2B2B" stroke-width="2"/>
+
+  <!-- Top Yellow Accent -->
+  <rect x="30" y="30" width="180" height="34" rx="17" fill="#FFC400"/>
+  <text x="120" y="52" fill="#090909" font-family="sans-serif" font-size="12" font-weight="900" text-anchor="middle" letter-spacing="1">POST-RUN RECOVERY</text>
+
+  <!-- Visual: Heart Rate Zone & Summary -->
+  <g transform="translate(60, 90)">
+    <rect width="480" height="230" rx="16" fill="#141414" stroke="#262626" stroke-width="1.5"/>
+    
+    <circle cx="120" cy="115" r="65" fill="#1A1A1A" stroke="#FFC400" stroke-width="8" stroke-dasharray="320 80"/>
+    <text x="120" y="112" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="800" text-anchor="middle">148</text>
+    <text x="120" y="132" fill="#FFC400" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">AVG BPM</text>
+
+    <!-- Zone Distribution -->
+    <g transform="translate(230, 45)">
+      <text x="0" y="20" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="700">Aerobic Zone 2 / 3</text>
+      <text x="0" y="40" fill="#A8A8A8" font-family="sans-serif" font-size="12">82% in optimal fat oxidation zone</text>
+
+      <rect x="0" y="60" width="200" height="12" rx="6" fill="#242424"/>
+      <rect x="0" y="60" width="164" height="12" rx="6" fill="#FFC400"/>
+
+      <text x="0" y="105" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="700">Cooldown Cadence</text>
+      <text x="0" y="125" fill="#A8A8A8" font-family="sans-serif" font-size="12">168 steps/min steady turnover</text>
+      
+      <rect x="0" y="145" width="200" height="12" rx="6" fill="#242424"/>
+      <rect x="0" y="145" width="180" height="12" rx="6" fill="#FFD84D"/>
+    </g>
+  </g>
+
+  <!-- Photo placeholder indicator -->
+  <text x="40" y="375" fill="#FFFFFF" font-family="sans-serif" font-size="20" font-weight="800">Cardiovascular Adaptations</text>
+  <text x="40" y="405" fill="#A8A8A8" font-family="sans-serif" font-size="13">Finished session with hydration and active stretching for optimal recovery.</text>
+</svg>
+

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="mus2Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#222222"/>
+      <stop offset="100%" stop-color="#0E0E0E"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" rx="20" fill="url(#mus2Grad)"/>
+  <rect x="2" y="2" width="596" height="446" rx="18" fill="none" stroke="#2B2B2B" stroke-width="2"/>
+
+  <!-- Top Yellow Pill Badge -->
+  <rect x="30" y="30" width="180" height="34" rx="17" fill="#FFC400"/>
+  <text x="120" y="52" fill="#090909" font-family="sans-serif" font-size="12" font-weight="900" text-anchor="middle" letter-spacing="1">MOOD TRANSITION</text>
+
+  <!-- Graphic: Before vs After Mood Shift -->
+  <g transform="translate(60, 90)">
+    <rect width="480" height="230" rx="16" fill="#141414" stroke="#262626" stroke-width="1.5"/>
+    
+    <!-- State 1 (Before) -->
+    <g transform="translate(40, 35)">
+      <rect width="180" height="160" rx="14" fill="#1B1B1B" stroke="#2A2A2A"/>
+      <circle cx="90" cy="55" r="30" fill="#292929"/>
+      <!-- Neutral / fatigued face -->
+      <circle cx="80" cy="50" r="3" fill="#A8A8A8"/>
+      <circle cx="100" cy="50" r="3" fill="#A8A8A8"/>
+      <line x1="78" y1="68" x2="102" y2="68" stroke="#A8A8A8" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="90" y="115" fill="#A8A8A8" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">BEFORE</text>
+      <text x="90" y="138" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">Fatigued &amp; Scattered</text>
+    </g>
+
+    <!-- Arrow in middle -->
+    <circle cx="240" cy="115" r="18" fill="#FFC400"/>
+    <path d="M 235 110 L 245 115 L 235 120" fill="none" stroke="#090909" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- State 2 (After) -->
+    <g transform="translate(260, 35)">
+      <rect width="180" height="160" rx="14" fill="#1B1B1B" stroke="#FFC400" stroke-width="1.5"/>
+      <circle cx="90" cy="55" r="30" fill="#FFC400" opacity="0.2"/>
+      <!-- Happy / calm focused face -->
+      <circle cx="80" cy="50" r="3.5" fill="#FFC400"/>
+      <circle cx="100" cy="50" r="3.5" fill="#FFC400"/>
+      <path d="M 78 62 Q 90 74 102 62" fill="none" stroke="#FFC400" stroke-width="3" stroke-linecap="round"/>
+      <text x="90" y="115" fill="#FFC400" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">AFTER (RESET)</text>
+      <text x="90" y="138" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">Calm, Centered &amp; Clear</text>
+    </g>
+  </g>
+
+  <!-- Photo placeholder indicator -->
+  <text x="40" y="375" fill="#FFFFFF" font-family="sans-serif" font-size="20" font-weight="800">Mindfulness Reflection Environment</text>
+  <text x="40" y="405" fill="#A8A8A8" font-family="sans-serif" font-size="13">Structured quiet time allows mental decluttering and nervous system reset.</text>
+</svg>
+

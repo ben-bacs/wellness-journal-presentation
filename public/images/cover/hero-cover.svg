@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141414" />
+      <stop offset="50%" stop-color="#090909" />
+      <stop offset="100%" stop-color="#171717" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD84D" />
+      <stop offset="100%" stop-color="#FFC400" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#222222" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="800" fill="url(#bgGrad)"/>
+  <rect width="1200" height="800" fill="url(#grid)" opacity="0.4"/>
+
+  <!-- Geometric Yellow Accent Block -->
+  <rect x="750" y="80" width="370" height="640" rx="32" fill="url(#goldGrad)"/>
+  <circle cx="750" cy="80" r="140" fill="#090909" opacity="0.1"/>
+
+  <!-- Inner Dark Panel -->
+  <rect x="100" y="100" width="600" height="600" rx="24" fill="#171717" stroke="#2B2B2B" stroke-width="2"/>
+  
+  <!-- Modern Geometric Visuals -->
+  <circle cx="400" cy="360" r="160" fill="none" stroke="#FFC400" stroke-width="3" stroke-dasharray="8 8" opacity="0.6"/>
+  <circle cx="400" cy="360" r="110" fill="#222222"/>
+  
+  <!-- Reset Core Icon in Center -->
+  <path d="M400 290 L400 350" stroke="#FFC400" stroke-width="12" stroke-linecap="round"/>
+  <path d="M340 330 A70 70 0 1 0 460 330" fill="none" stroke="#FFC400" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- Floating Badge -->
+  <rect x="140" y="140" width="180" height="42" rx="21" fill="#FFC400"/>
+  <text x="230" y="166" fill="#090909" font-family="sans-serif" font-size="14" font-weight="800" text-anchor="middle" letter-spacing="2">SYSTEM RESET</text>
+
+  <!-- Typography Inside Panel -->
+  <text x="140" y="580" fill="#FFFFFF" font-family="sans-serif" font-size="34" font-weight="900" letter-spacing="-1">FOUR HABITS</text>
+  <text x="140" y="620" fill="#FFC400" font-family="sans-serif" font-size="22" font-weight="700" letter-spacing="1">FOR BETTER SYSTEM PERFORMANCE</text>
+  <text x="140" y="655" fill="#A8A8A8" font-family="sans-serif" font-size="16">Personal Wellness Journal • Benedict Neil D. Bacud (BSIT 4B)</text>
+
+  <!-- Yellow Side Card Overlay Content -->
+  <rect x="800" y="140" width="270" height="180" rx="20" fill="#090909"/>
+  <text x="830" y="200" fill="#FFC400" font-family="sans-serif" font-size="32" font-weight="900">100%</text>
+  <text x="830" y="235" fill="#F8F8F5" font-family="sans-serif" font-size="16" font-weight="700">OPTIMIZED RECOVERY</text>
+  <text x="830" y="265" fill="#A8A8A8" font-family="sans-serif" font-size="13">Sleep • Nutrition • Movement • Mind</text>
+
+  <!-- Side Floating Pill Badge -->
+  <rect x="800" y="360" width="270" height="80" rx="20" fill="#090909"/>
+  <circle cx="845" cy="400" r="22" fill="#FFC400"/>
+  <path d="M840 395 L850 400 L840 405 Z" fill="#090909"/>
+  <text x="885" y="398" fill="#FFFFFF" font-family="sans-serif" font-size="15" font-weight="700">A DAY OF RESET</text>
+  <text x="885" y="418" fill="#A8A8A8" font-family="sans-serif" font-size="13">Interactive Presentation</text>
+
+  <rect x="800" y="480" width="270" height="190" rx="20" fill="#090909"/>
+  <text x="830" y="530" fill="#FFC400" font-family="sans-serif" font-size="14" font-weight="800" letter-spacing="2">HABIT PROTOCOLS</text>
+  <text x="830" y="565" fill="#F8F8F5" font-family="sans-serif" font-size="14">01. Sleep: System Restart</text>
+  <text x="830" y="595" fill="#F8F8F5" font-family="sans-serif" font-size="14">02. Nutrition: Proper Fuel</text>
+  <text x="830" y="625" fill="#F8F8F5" font-family="sans-serif" font-size="14">03. Jogging: Maintenance</text>
+  <text x="830" y="655" fill="#F8F8F5" font-family="sans-serif" font-size="14">04. Music &amp; Mindfulness</text>
+</svg>
+
